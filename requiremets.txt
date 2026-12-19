@@ -1,0 +1,7 @@
+langchain
+langchain-groq
+pypdf
+python-docx
+dotenv
+langchain-community
+streamlit
